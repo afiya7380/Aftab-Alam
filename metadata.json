@@ -1,0 +1,8 @@
+{
+  "name": "Duplicate UNO",
+  "description": "Real-time online multiplayer Duplicate UNO card game with classic rules, private rooms, matchmaking, AI opponents, rankings, and custom house rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
